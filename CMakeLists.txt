@@ -27,8 +27,8 @@ option(GLM_BUILD_INSTALL "Generate the install target" ${GLM_IS_MASTER_PROJECT})
 
 include(GNUInstallDirs)
 
-option(GLM_ENABLE_CXX_17 "Enable C++ 17" OFF)
-option(GLM_ENABLE_CXX_20 "Enable C++ 20" OFF)
+option(GLM_ENABLE_CXX_17 "Enable C++ 17" ON)
+option(GLM_ENABLE_CXX_20 "Enable C++ 20" ON)
 
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
@@ -263,4 +263,6 @@ if (GLM_BUILD_INSTALL)
 		"${CMAKE_COMMAND}" -P
 		"${CMAKE_CURRENT_BINARY_DIR}/cmake_uninstall.cmake"
 	)
+else() # Using glm as a dependency.
+	set_target_properties(glm PROPERTIES FOLDER Dependencies)
 endif()

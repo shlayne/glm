@@ -1,3 +1,9 @@
+# Build
+build/
+
+# Git
+**.TMP
+
 # Compiled Object files
 *.slo
 *.lo
