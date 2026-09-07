@@ -264,5 +264,5 @@ if (GLM_BUILD_INSTALL)
 		"${CMAKE_CURRENT_BINARY_DIR}/cmake_uninstall.cmake"
 	)
 else() # Using glm as a dependency.
-	set_target_properties(glm PROPERTIES FOLDER Dependencies)
+	set_target_properties(glm PROPERTIES FOLDER dependencies)
 endif()
